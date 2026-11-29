@@ -18,6 +18,7 @@
       "uzuz",
       "uzuz",
       "uzuz",
+      "uzuz",
       "uzuz"
     ],
     "a8_invite": [
@@ -25,7 +26,8 @@
       "a8_mayoi",
       "a8_hitori",
       "a8_aidani",
-      "a8_kyuujin"
+      "a8_kyuujin",
+      "a8_jikan"
     ],
     "appeal": [
       "surprise",
@@ -497,7 +499,8 @@
       "gs_shanai_soudan",
       "gs_kibou",
       "gs_naitei_hikaku",
-      "gs_chiiki"
+      "gs_chiiki",
+      "gs_tanaoroshi"
     ],
     "howto": [
       "hw_first_cosme",
@@ -1138,7 +1141,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 5,
+    "late": 6,
     "latemorning": 6,
     "midmorning": 0,
     "morning": 3,
@@ -1148,7 +1151,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "comparison",
     "casual",
     "guide",
     "question",
@@ -1167,7 +1169,8 @@
     "guide",
     "guide",
     "comparison",
-    "casual"
+    "casual",
+    "guide_a8"
   ],
   "threads_token": {
     "expires_at": "2027-01-21T23:24:45.252267+00:00",
