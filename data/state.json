@@ -539,7 +539,6 @@
       "pn_shiyou"
     ],
     "question": [
-      "q_hair_dry",
       "q_travel",
       "q_time_of_day",
       "q_empty",
@@ -738,7 +737,8 @@
       "q_senpai",
       "q_monday",
       "q_teiji",
-      "q_nenshu_kijun"
+      "q_nenshu_kijun",
+      "q_kyuujin_mitemiru"
     ],
     "recommend_closing": [
       "rl_fit",
@@ -1146,12 +1146,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 3,
+    "noon": 4,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "casual",
     "guide",
     "question",
     "guide",
@@ -1170,7 +1169,8 @@
     "guide",
     "comparison",
     "casual",
-    "guide_a8"
+    "guide_a8",
+    "question"
   ],
   "threads_token": {
     "expires_at": "2027-01-28T23:49:01.527643+00:00",
