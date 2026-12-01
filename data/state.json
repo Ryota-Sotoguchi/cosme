@@ -490,7 +490,8 @@
       "g_shikaku",
       "g_kaisuu_kuuhaku",
       "g_zaishoku",
-      "g_keirekisho"
+      "g_keirekisho",
+      "g_gyakushitsumon"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1142,7 +1143,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 6,
+    "late": 0,
     "latemorning": 0,
     "midmorning": 0,
     "morning": 3,
@@ -1152,7 +1153,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "question",
     "guide",
     "longform",
     "guide",
@@ -1171,6 +1171,7 @@
     "casual",
     "guide_a8",
     "question",
+    "guide",
     "guide"
   ],
   "threads_token": {
