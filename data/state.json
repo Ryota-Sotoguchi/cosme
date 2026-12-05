@@ -497,7 +497,8 @@
       "g_keirekisho",
       "g_gyakushitsumon",
       "g_fusaiyou",
-      "g_hikitsugi"
+      "g_hikitsugi",
+      "g_ido"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1153,7 +1154,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 2,
-    "latemorning": 2,
+    "latemorning": 3,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1162,7 +1163,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "longform",
     "question",
     "guide_site",
@@ -1181,7 +1181,8 @@
     "question",
     "casual",
     "guide",
-    "casual"
+    "casual",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-01-28T23:49:01.527643+00:00",
