@@ -54,7 +54,6 @@
       "conditional"
     ],
     "casual": [
-      "cm_shopping",
       "cm_weekend_slow",
       "cm_s_sleepy",
       "cm_favorite_combo",
@@ -253,7 +252,8 @@
       "cm_long_taishoku",
       "cm_bonus",
       "cm_long_nenshu",
-      "cm_toshi"
+      "cm_toshi",
+      "cm_long_tensyoku"
     ],
     "casual_brand": [
       "brand",
@@ -1157,12 +1157,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 6,
+    "noon": 0,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "guide",
     "longform",
     "question",
@@ -1181,7 +1180,8 @@
     "guide_a8",
     "question",
     "casual",
-    "guide"
+    "guide",
+    "casual"
   ],
   "threads_token": {
     "expires_at": "2027-01-28T23:49:01.527643+00:00",
