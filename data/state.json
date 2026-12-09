@@ -504,7 +504,8 @@
       "g_hikitsugi",
       "g_ido",
       "g_scout",
-      "g_remote"
+      "g_remote",
+      "g_agent"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1165,7 +1166,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 4,
-    "latemorning": 6,
+    "latemorning": 0,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1174,7 +1175,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide_a8",
     "question",
     "guide",
     "guide",
@@ -1193,7 +1193,8 @@
     "casual",
     "guide",
     "casual",
-    "comparison"
+    "comparison",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-02-04T23:59:43.183788+00:00",
