@@ -505,7 +505,8 @@
       "g_ido",
       "g_scout",
       "g_remote",
-      "g_agent"
+      "g_agent",
+      "g_riyuu"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1165,7 +1166,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 4,
+    "late": 5,
     "latemorning": 0,
     "midmorning": 0,
     "morning": 3,
@@ -1175,7 +1176,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "question",
     "guide",
     "guide",
     "longform",
@@ -1194,6 +1194,7 @@
     "guide",
     "casual",
     "comparison",
+    "guide",
     "guide"
   ],
   "threads_token": {
