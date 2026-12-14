@@ -511,7 +511,8 @@
       "g_remote",
       "g_agent",
       "g_riyuu",
-      "g_saishuu"
+      "g_saishuu",
+      "g_taishoku_tsutaekata"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1173,7 +1174,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 1,
+    "late": 2,
     "latemorning": 0,
     "midmorning": 0,
     "morning": 3,
@@ -1183,7 +1184,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide_a8",
     "question",
     "casual",
     "guide",
@@ -1202,7 +1202,8 @@
     "guide_a8",
     "question",
     "guide",
-    "guide_a8"
+    "guide_a8",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-02-12T07:29:41.435889+00:00",
