@@ -514,7 +514,8 @@
       "g_agent",
       "g_riyuu",
       "g_saishuu",
-      "g_taishoku_tsutaekata"
+      "g_taishoku_tsutaekata",
+      "g_sankagetsu"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1179,7 +1180,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 2,
-    "latemorning": 0,
+    "latemorning": 1,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1188,7 +1189,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "casual",
     "guide",
     "casual",
     "guide",
@@ -1207,7 +1207,8 @@
     "guide",
     "guide_a8",
     "guide",
-    "longform"
+    "longform",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-02-12T07:29:41.435889+00:00",
