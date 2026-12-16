@@ -515,7 +515,8 @@
       "g_riyuu",
       "g_saishuu",
       "g_taishoku_tsutaekata",
-      "g_sankagetsu"
+      "g_sankagetsu",
+      "g_kuchikomi"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1179,7 +1180,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 2,
+    "late": 3,
     "latemorning": 1,
     "midmorning": 0,
     "morning": 3,
@@ -1189,7 +1190,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "casual",
     "guide",
     "guide",
@@ -1208,6 +1208,7 @@
     "guide_a8",
     "guide",
     "longform",
+    "guide",
     "guide"
   ],
   "threads_token": {
