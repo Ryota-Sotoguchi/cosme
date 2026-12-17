@@ -570,7 +570,6 @@
       "pn_shiyou"
     ],
     "question": [
-      "q_store_or_net",
       "q_fail",
       "q_stock",
       "q_sale",
@@ -769,7 +768,8 @@
       "q_kyuujin_mitemiru",
       "q_remote_or_nenshu",
       "q_boss_type",
-      "q_tensyoku_kikkake"
+      "q_tensyoku_kikkake",
+      "q_taishoku_tsutaeru"
     ],
     "recommend_closing": [
       "rl_fit",
@@ -1185,12 +1185,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 5,
+    "noon": 6,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "casual",
     "guide",
     "guide",
     "longform",
@@ -1209,7 +1208,8 @@
     "guide",
     "longform",
     "guide",
-    "guide"
+    "guide",
+    "question"
   ],
   "threads_token": {
     "expires_at": "2027-02-12T07:29:41.435889+00:00",
