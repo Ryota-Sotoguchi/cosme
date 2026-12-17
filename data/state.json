@@ -531,7 +531,8 @@
       "gs_koushou",
       "gs_uchiwake",
       "gs_agaranai",
-      "gs_kyuujin_haba"
+      "gs_kyuujin_haba",
+      "gs_mikeiken"
     ],
     "howto": [
       "hw_first_cosme",
@@ -1180,7 +1181,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 3,
+    "late": 4,
     "latemorning": 2,
     "midmorning": 0,
     "morning": 3,
@@ -1190,7 +1191,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "longform",
     "question",
     "guide_site",
@@ -1209,7 +1209,8 @@
     "guide",
     "guide",
     "question",
-    "casual"
+    "casual",
+    "guide_site"
   ],
   "threads_token": {
     "expires_at": "2027-02-12T07:29:41.435889+00:00",
