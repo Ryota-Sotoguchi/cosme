@@ -529,7 +529,8 @@
       "g_mikeiken",
       "g_jiku",
       "g_shibou",
-      "g_online"
+      "g_online",
+      "g_shoudaku_mae"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1200,7 +1201,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 1,
+    "late": 2,
     "latemorning": 0,
     "midmorning": 0,
     "morning": 3,
@@ -1210,7 +1211,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "longform",
     "guide",
     "guide",
     "question",
@@ -1229,6 +1229,7 @@
     "casual",
     "guide_a8",
     "question",
+    "guide",
     "guide"
   ],
   "threads_token": {
