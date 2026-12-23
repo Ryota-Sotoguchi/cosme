@@ -532,7 +532,8 @@
       "g_jiku",
       "g_shibou",
       "g_online",
-      "g_shoudaku_mae"
+      "g_shoudaku_mae",
+      "g_nyuusha"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1206,7 +1207,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 2,
-    "latemorning": 0,
+    "latemorning": 1,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1215,7 +1216,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "question",
     "casual",
     "guide_site",
@@ -1234,7 +1234,8 @@
     "question",
     "guide",
     "guide",
-    "longform"
+    "longform",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-02-18T21:16:20.098141+00:00",
