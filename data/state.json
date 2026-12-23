@@ -591,7 +591,6 @@
       "pn_shiyou"
     ],
     "question": [
-      "q_sale",
       "q_night_care",
       "q_change",
       "q_bath_time",
@@ -790,7 +789,8 @@
       "q_tensyoku_kikkake",
       "q_taishoku_tsutaeru",
       "q_scout",
-      "q_shukkin"
+      "q_shukkin",
+      "q_seichou"
     ],
     "recommend_closing": [
       "rl_fit",
@@ -1212,12 +1212,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 5,
+    "noon": 6,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "casual",
     "guide_site",
     "casual",
     "guide",
@@ -1236,7 +1235,8 @@
     "guide",
     "longform",
     "guide",
-    "guide"
+    "guide",
+    "question"
   ],
   "threads_token": {
     "expires_at": "2027-02-18T21:16:20.098141+00:00",
