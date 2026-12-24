@@ -62,7 +62,6 @@
       "conditional"
     ],
     "casual": [
-      "cm_two_bottles",
       "cm_night_owl",
       "cm_lid",
       "cm_too_many_tabs",
@@ -261,7 +260,8 @@
       "cm_gomen",
       "cm_payday",
       "cm_nomikai",
-      "cm_monday_heavy"
+      "cm_monday_heavy",
+      "cm_yuukyu"
     ],
     "casual_brand": [
       "brand",
@@ -1208,7 +1208,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 3,
-    "latemorning": 1,
+    "latemorning": 2,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1217,7 +1217,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide_site",
     "casual",
     "guide",
     "guide",
@@ -1236,7 +1235,8 @@
     "longform",
     "guide",
     "guide",
-    "question"
+    "question",
+    "casual"
   ],
   "threads_token": {
     "expires_at": "2027-02-18T21:16:20.098141+00:00",
