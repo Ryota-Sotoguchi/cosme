@@ -541,7 +541,8 @@
       "g_kanrishoku",
       "g_fukugyou",
       "g_shikaku",
-      "g_kyuujinhyou"
+      "g_kyuujinhyou",
+      "g_jikoshoukai"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1218,7 +1219,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 6,
+    "late": 0,
     "latemorning": 5,
     "midmorning": 0,
     "morning": 3,
@@ -1228,7 +1229,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "comparison",
     "casual",
     "guide_a8",
     "question",
@@ -1247,6 +1247,7 @@
     "question",
     "guide_a8",
     "casual",
+    "guide",
     "guide"
   ],
   "threads_token": {
