@@ -540,7 +540,8 @@
       "g_nyuusha",
       "g_kanrishoku",
       "g_fukugyou",
-      "g_shikaku"
+      "g_shikaku",
+      "g_kyuujinhyou"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1218,7 +1219,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 6,
-    "latemorning": 4,
+    "latemorning": 5,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1227,7 +1228,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "comparison",
     "casual",
     "guide_a8",
@@ -1246,7 +1246,8 @@
     "longform",
     "question",
     "guide_a8",
-    "casual"
+    "casual",
+    "guide"
   ],
   "threads_token": {
     "expires_at": "2027-02-18T21:16:20.098141+00:00",
