@@ -606,7 +606,6 @@
       "pn_shiyou"
     ],
     "question": [
-      "q_change",
       "q_bath_time",
       "q_how_many",
       "q_price_line",
@@ -805,7 +804,8 @@
       "q_scout",
       "q_shukkin",
       "q_seichou",
-      "q_meeting"
+      "q_meeting",
+      "q_40_tensyoku"
     ],
     "recommend_closing": [
       "rl_fit",
@@ -1231,12 +1231,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 3,
+    "noon": 4,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "guide",
     "longform",
     "guide",
@@ -1255,7 +1254,8 @@
     "guide",
     "comparison",
     "casual",
-    "guide_a8"
+    "guide_a8",
+    "question"
   ],
   "threads_token": {
     "expires_at": "2027-02-25T21:58:12.348984+00:00",
