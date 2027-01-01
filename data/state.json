@@ -66,7 +66,6 @@
       "conditional"
     ],
     "casual": [
-      "cm_shelf_life",
       "cm_borrow",
       "cm_cold_hands",
       "cm_wrong_shade",
@@ -265,7 +264,8 @@
       "cm_meeting",
       "cm_senior",
       "cm_camera_off",
-      "cm_online_mtg"
+      "cm_online_mtg",
+      "cm_nemui"
     ],
     "casual_brand": [
       "brand",
@@ -1240,12 +1240,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 6,
+    "noon": 0,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "guide",
     "guide",
     "longform",
     "question",
@@ -1264,7 +1263,8 @@
     "guide",
     "question",
     "casual",
-    "guide_site"
+    "guide_site",
+    "casual"
   ],
   "threads_token": {
     "expires_at": "2027-02-25T21:58:12.348984+00:00",
