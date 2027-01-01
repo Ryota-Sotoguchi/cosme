@@ -553,7 +553,8 @@
       "g_hikitome",
       "g_tetsuzuki",
       "g_hyouka",
-      "g_ugokanai"
+      "g_ugokanai",
+      "g_kaisuu_kuuhaku"
     ],
     "guide_site": [
       "gs_koushou",
@@ -1236,7 +1237,7 @@
     "autoreply_shape": 1,
     "earlynight": 5,
     "evening": 2,
-    "late": 4,
+    "late": 5,
     "latemorning": 3,
     "midmorning": 0,
     "morning": 3,
@@ -1246,7 +1247,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "longform",
     "question",
     "guide_a8",
     "casual",
@@ -1265,6 +1265,7 @@
     "casual",
     "guide_site",
     "casual",
+    "guide",
     "guide"
   ],
   "threads_token": {
