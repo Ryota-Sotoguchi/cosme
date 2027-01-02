@@ -617,7 +617,6 @@
       "pn_shiyou"
     ],
     "question": [
-      "q_how_many",
       "q_price_line",
       "q_season",
       "q_deciding",
@@ -816,7 +815,8 @@
       "q_seichou",
       "q_meeting",
       "q_40_tensyoku",
-      "q_yameta_ato"
+      "q_yameta_ato",
+      "q_zangyou_genkai"
     ],
     "recommend_closing": [
       "rl_fit",
@@ -1242,7 +1242,7 @@
     "earlynight": 5,
     "evening": 2,
     "late": 5,
-    "latemorning": 3,
+    "latemorning": 4,
     "midmorning": 0,
     "morning": 3,
     "night": 2,
@@ -1251,7 +1251,6 @@
     "price_band_window": 2
   },
   "template_history": [
-    "guide_a8",
     "casual",
     "guide",
     "guide",
@@ -1270,7 +1269,8 @@
     "casual",
     "guide",
     "guide",
-    "longform"
+    "longform",
+    "question"
   ],
   "threads_token": {
     "expires_at": "2027-02-25T21:58:12.348984+00:00",
