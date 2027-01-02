@@ -414,7 +414,8 @@
       "tcta_voice",
       "tcta_price",
       "tcta_detail",
-      "bcta_detail"
+      "bcta_detail",
+      "tcta_voice"
     ],
     "disclaimer": [
       "dc_point",
@@ -456,7 +457,8 @@
       "td_vary",
       "td_stock",
       "td_vary",
-      "bd_point"
+      "bd_point",
+      "td_vary"
     ],
     "essay": [
       "body_soap",
@@ -880,7 +882,8 @@
       "trc_scene",
       "trc_one",
       "trc_scene",
-      "brc_one"
+      "brc_one",
+      "trc_scene"
     ],
     "roundup_comparison": [
       "ru_cmp_1",
@@ -922,7 +925,8 @@
       "trp_three",
       "trp_three",
       "trp_band",
-      "bru_band_1"
+      "bru_band_1",
+      "trp_scene"
     ],
     "roundup_review_heavy": [
       "ru_rev_1"
@@ -1242,12 +1246,11 @@
     "midmorning": 0,
     "morning": 3,
     "night": 2,
-    "noon": 0,
+    "noon": 1,
     "predinner": 2,
     "price_band_window": 2
   },
   "template_history": [
-    "question",
     "guide_a8",
     "casual",
     "guide",
@@ -1266,7 +1269,8 @@
     "guide_site",
     "casual",
     "guide",
-    "guide"
+    "guide",
+    "longform"
   ],
   "threads_token": {
     "expires_at": "2027-02-25T21:58:12.348984+00:00",
